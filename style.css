@@ -1,0 +1,103 @@
+body {
+  background: linear-gradient(120deg, #74ebd5 0%, #acb6e5 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+  background: rgba(24, 83, 140, 0.92);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+}
+.logo {
+  color: #fff;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li {
+  display: inline;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #fdde77;
+}
+
+/* Main dashboard styling as before */
+main {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  margin-top: 30px;
+}
+h1, h2 {
+  text-align: center;
+  color: #18538C;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+input, button {
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 6px;
+  border: 1px solid #ccd6e0;
+}
+button {
+  background: #18538C;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #103F67;
+}
+#bookList {
+  list-style: none;
+  padding: 0;
+}
+.book-item {
+  background: #d6e9f8;
+  margin-bottom: 10px;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+}
+.delete-btn {
+  background: #e9576e;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background: #b62e44;
+}
